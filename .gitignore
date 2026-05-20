@@ -1,0 +1,7 @@
+# Local notes and generated artifacts.
+.DS_Store
+*.tmp
+*.log
+
+# Local lint reports.
+/local-reports/
